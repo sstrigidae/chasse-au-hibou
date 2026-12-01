@@ -94,4 +94,4 @@ Le hibou a 3 vies et lorsqu'elles sont épuisées, le jeu est terminé. Pendant 
 
 ---
 
-Made by [Denys Shcherba](https://github.com/sstrigidae) and Ivan Osadtsiv.
+Made by [Denys Shcherba](https://github.com/sstrigidae) and [Ivan Osadtsiv](https://github.com/noyorez).
